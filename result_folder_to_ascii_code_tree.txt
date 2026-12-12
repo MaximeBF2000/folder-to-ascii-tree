@@ -1,0 +1,9 @@
+├─ .git/
+├─ .gitignore
+├─ README.md
+├─ cli.ts
+├─ main.ts
+├─ node_modules/
+├─ package.json
+├─ pnpm-lock.yaml
+└─ result_folder_to_ascii_code_tree.txt
